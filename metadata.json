@@ -1,0 +1,6 @@
+{
+  "name": "Juego de Cartas Trivia",
+  "description": "Juego interactivo de cartas de colores con preguntas secretas, banco para guardar jugadores, extracción desde Excel, eliminación automática al responder mal y selector de participantes para la siguiente ronda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
